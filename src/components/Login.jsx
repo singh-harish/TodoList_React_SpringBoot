@@ -38,7 +38,7 @@ class Login extends Component {
     loginClicked() {
         if(this.state.username==='qwe' && this.state.password==='qwe'){
             // here we use navigate method to redirect to next page
-            this.props.navigate('/welcome');
+            this.props.navigate(`/welcome/${this.state.username}`);
 
             // will also work with new tab opened
             // window.open('/welcome')

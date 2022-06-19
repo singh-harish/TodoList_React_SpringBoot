@@ -3,6 +3,7 @@ import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import Login from "./Login";
 import Welcome from "./Welcome";
 import Error from "./Error";
+import TodosComponent from "./TodosComponent";
 
 class TodoApp extends Component {
     render() {
@@ -12,7 +13,8 @@ class TodoApp extends Component {
                     <Routes>
                         <Route path="/" element={<Welcome/>}/>
                         <Route path="/login" element={<Login/>}/>
-                        <Route path="/welcome" element={<Welcome/>}/>
+                        <Route path="/todo" element={<TodosComponent/>}/>
+                        <Route path="/welcome/:name" element={<Welcome/>}/>
                         <Route path="/error" element={<Error/>}/>
                     </Routes>
                 </Router>
