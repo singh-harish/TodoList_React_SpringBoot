@@ -6,9 +6,9 @@ class TodosComponent extends Component {
         super(props)
         this.state = {
             todos :[
-                {id: 1, desc: 'Learn React'},
-                {id: 2, desc: 'Learn Spring'},
-                {id: 3, desc: 'Learn JPA'},
+                {id: 1, desc: 'Learn React', done: false, compDate: new Date()},
+                {id: 2, desc: 'Learn Spring', done: false, compDate: new Date()},
+                {id: 3, desc: 'Learn JPA', done: false, compDate: new Date()},
             ]
         }
     }
@@ -22,6 +22,8 @@ class TodosComponent extends Component {
                         <tr>
                             <th>ID</th>
                             <th>DESCRIPTION</th>
+                            <th>IS COMPLETED ?</th>
+                            <th>DATE OF COMPLETION</th>
                         </tr>
                     </thead>
                     <tbody> {
@@ -30,6 +32,8 @@ class TodosComponent extends Component {
                             <tr>
                                 <td>{todo.id}</td>
                                 <td>{todo.desc}</td>
+                                <td>{todo.done.toString()}</td>
+                                <td>{todo.compDate.toString()}</td>
                             </tr>
                         )
                     }

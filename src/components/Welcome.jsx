@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { BrowserRouter, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 
 // functional component made to intialize navigate object 
 // which can only be initialized from a functional component 
@@ -14,7 +14,7 @@ class Welcome extends Component {
     render() {
         return (
             <div>
-                <h1>Hello {this.props.params.name}! You are on HomePage</h1>
+                <h1>Hello {this.props.params.name}! You are on HomePage. Manage your <Link to="/todo">Here</Link></h1>
             </div>
         )
     }
