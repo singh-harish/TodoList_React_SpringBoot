@@ -15,9 +15,9 @@ class TodosComponent extends Component {
 
     render() {
         return (
-            <div>
+            <div className="container">
                 <h1>Todo Tasks</h1>
-                <table>
+                <table className="table">
                     <thead>
                         <tr>
                             <th>ID</th>
